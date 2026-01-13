@@ -1,0 +1,1 @@
+A console-based Java application designed to manage student records efficiently using object-oriented programming principles. The system supports full CRUD operations with input validation, and file-based data persistence.
